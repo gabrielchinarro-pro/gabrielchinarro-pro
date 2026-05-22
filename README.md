@@ -1,5 +1,3 @@
-## Hi there 👋
-
 # Gabriel Chinarro
 
 **Serial founder · Agentic architect**
