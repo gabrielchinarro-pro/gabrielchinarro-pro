@@ -11,10 +11,10 @@ I've built and proven this on a real product in production, handling payments ev
 ---
 
 **What I'm building**
-The open-source playbook for delivering real software with agents. *(repo coming soon)*
+[**Mainstay**](https://github.com/gabrielchinarro-pro/mainstay) — the open-source playbook for delivering real software with agents. The memory, contracts, and guardrails that keep an agent's output upright. It's live.
 
 **Where I write**
-I share what I learn about agentic infrastructure on [LinkedIn](https://www.linkedin.com/in/gabriel-chinarro/).
+I share what I learn about agentic infrastructure on [X](https://x.com/GChinarro) and [LinkedIn](https://www.linkedin.com/in/gabriel-chinarro/).
 
 **Home**
 Everything in one place: [gabrielchinarro.com](https://gabrielchinarro.com)
