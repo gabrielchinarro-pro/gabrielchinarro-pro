@@ -16,6 +16,9 @@ The open-source playbook for delivering real software with agents. *(repo coming
 **Where I write**
 I share what I learn about agentic infrastructure on [LinkedIn](https://www.linkedin.com/in/gabriel-chinarro/).
 
+**Home**
+Everything in one place: [gabrielchinarro.com](https://gabrielchinarro.com)
+
 ---
 
 Off the keyboard: barbecues, and learning from others. The best ideas I've had this year came from people doing things differently than me. If you're building in this space, let's talk.
