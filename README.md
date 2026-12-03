@@ -1,24 +1,17 @@
 # Gabriel Chinarro
 
-**Serial founder · Agentic architect**
+Founder. I run fleets of coding agents in production, and I build what keeps them in line: written guardrails, adversarial review, replayable proof, and a human go before anything irreversible.
 
-I build the infrastructure that lets AI agents ship entire projects, not tickets.
+**Published**
+- [Mainstay](https://github.com/gabrielchinarro-pro/mainstay) — a method for agent-driven software delivery: memory, contracts, guardrails, proof. MIT, English and French.
+- [The Pantheon: the facade](https://github.com/gabrielchinarro-pro/mainstay/blob/main/PANTHEON.md) — the law my agents run under. One name per function, an announcement before execution, an adversarial loop, and irreversible gates nobody crosses without explicit human consent.
 
-Most people still use AI coding agents the way they used their old tools — one task, one function, one ticket at a time. I work the other way around. With the right frame (a memory that doesn't lie, contracts that leave no ambiguity, limits that are never crossed), an agent can take on a whole project, sometimes several at once. What used to take twelve months ships in three weeks. Not because the model got better, but because the frame did.
+**Operated (private)**
+- Since June 2026, Claude Code agents write and ship the code of the products I run: a payments platform, a multi-store e-commerce platform, and a voice AI app for passing stories on.
+- I design and integrate AI architecture inside client companies.
+- An adversarial reviewer can refuse any commit. A mechanical acceptance run replays the proof. Push, deploy and send wait for my written go.
 
-I've built and proven this on a real product in production, handling payments every day. Now I'm putting the method in the open, as simply as I can, so anyone can take it, adapt it, and make it better.
+**Now**
+- Halo Competition by White Circle, December 2026: turning Mainstay's guardrail probes into an RL reward.
 
----
-
-**What I'm building**
-[**Mainstay**](https://github.com/gabrielchinarro-pro/mainstay) — the open-source playbook for delivering real software with agents. The memory, contracts, and guardrails that keep an agent's output upright. It's live.
-
-**Where I write**
-I share what I learn about agentic infrastructure on [X](https://x.com/GChinarro) and [LinkedIn](https://www.linkedin.com/in/gabriel-chinarro/).
-
-**Home**
-Everything in one place: [gabrielchinarro.com](https://gabrielchinarro.com)
-
----
-
-Off the keyboard: barbecues, and learning from others. The best ideas I've had this year came from people doing things differently than me. If you're building in this space, let's talk.
+[gabrielchinarro.com](https://gabrielchinarro.com) · [X](https://x.com/GChinarro) · [LinkedIn](https://www.linkedin.com/in/gabriel-chinarro/)
